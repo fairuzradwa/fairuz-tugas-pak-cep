@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff; 
+            color: #8B0000; 
+        }
+
+        header {
+            background-color: #8B0000; 
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .project {
+            border: 1px solid #8B0000;
+            padding: 1rem;
+            margin: 1rem 0;
+            background-color: #8B0000;
+            color: #ffffff;
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Nama Anda</h1>
+        <p>Web Developer | Designer | Student</p>
+        <nav>
+            <a href="#about">Tentang saya</a>
+            <a href="#projects">Proyek</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>Halo! Saya Fairuz, siswa SMKN 2 Purwakarta. Saya kelas X PPLG 2. Ini adalah portofolio saya.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Proyek</h2>
+        <div class="project">
+            <h3>| Hobby |</h3>
+            <p> • Badminton</p>
+            <p> • Membaca Novel</p>
+            <p> • Mencoba hal baru</p>
+        </div>
+        <div class="project">
+            <h3>| Cita-Cita |</h3>
+            <p> • Bisa menghasilkan uang sendiri</p>
+            <p> • Mengunjungi berbagai negara</p>
+            <p> • Menjadi Cerdas</p>
+        </div>
+        <div class="project">
+            <h3>| Pencapaian |</h3>
+            <p> • Menjadi MC </p>
+            <p> • Ber Organisasi</p>
+            <p> • Konsisten menabung</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Kontak</h2>
+        <p>Email: fairuzradwa@gmail.com</p>
+        <p>WhatsApp: <a href="#" style="color:#8B0000;">083138276450</a></p>
+    </section>
+
+    <script>
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+</html>
